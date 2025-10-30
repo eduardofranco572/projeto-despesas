@@ -87,7 +87,7 @@
 
 .card-graph {
     padding: 1.5rem;
-    min-height: 250px;
+    min-height: 200px;
     display: flex;
     flex-direction: column;
 }
@@ -98,9 +98,8 @@
     align-items: center;
     justify-content: center;
     margin-top: 1rem;
-    min-height: 200px;
+    min-height: 150px;
 }
-
 
 .card-extract {
     flex: 1;

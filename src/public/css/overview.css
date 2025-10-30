@@ -23,6 +23,7 @@
 .overview-header p {
     font-size: 1rem;
     color: var(--sub-text);
+    margin-top: 0.6rem;
 }
 
 .card {
@@ -209,4 +210,83 @@
 .fab-main:hover {
     transform: scale(1.1);
     background-color: #256a6d;
+}
+
+.transaction-list-empty {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    gap: 1rem;
+}
+
+.transaction-list-empty i {
+    font-size: 3.5rem;
+    color: var(--sub-text);
+    opacity: 0.4;
+}
+
+.transaction-list-empty p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 0.5rem;
+}
+
+.transaction-list-empty span {
+    font-size: 0.9rem;
+    color: var(--sub-text);
+}
+
+.card-footer {
+    padding: 1rem 1.5rem;
+    border-top: 1px solid var(--background);
+}
+
+.btn-load-more {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease;
+}
+
+.btn-load-more:hover {
+    background-color: #333;
+}
+
+.btn-load-more:disabled {
+    background-color: var(--sub-text);
+    cursor: not-allowed;
+}
+
+.card-extract .transaction-list-empty {
+    display: none; 
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    gap: 1rem;
+    flex-grow: 1;
+}
+
+.card-extract .transaction-list-empty i {
+    font-size: 3.5rem;
+    color: var(--sub-text);
+    opacity: 0.4;
+}
+
+.card-extract .transaction-list-empty p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 0.5rem;
 }

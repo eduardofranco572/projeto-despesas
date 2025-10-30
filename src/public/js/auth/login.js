@@ -13,6 +13,10 @@ $(document).ready(function() {
                 data: JSON.stringify({ email, senha }),
             });
 
+            if (response.user) {
+                localStorage.setItem('user', JSON.stringify(response.user));
+            }
+
             await Swal.fire({
                 title: 'Sucesso!',
                 text: response.message,
@@ -24,6 +28,8 @@ $(document).ready(function() {
             window.location.href = '/index.html';
 
         } catch (error) {
+            localStorage.removeItem('user');
+            
             const errorMessage = error.responseJSON ? error.responseJSON.message : 'Erro ao conectar-se ao servidor.';
             Swal.fire({
                 title: 'Erro!',

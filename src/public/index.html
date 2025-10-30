@@ -38,26 +38,14 @@
                                 <span>Seu dashboard</span>
                             </a>
                         </li>
-                        <li>
-                            <a href="#">
-                                <span class="material-symbols-outlined">finance</span>
-                                <span>Budgets</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#">
-                                <span class="material-symbols-outlined">finance</span>
-                                <span>Pots</span>
-                            </a>
-                        </li>
                     </ul>
                 </nav>
             </div>
 
             <div class="footer-menu">
-                <a href="#">
-                    <span class="material-symbols-outlined">arrow_back</span>
-                    <span>Minimize Menu</span>
+                <a href="#" id="btn-logout">
+                    <span class="material-symbols-outlined">logout</span>
+                    <span>Sair da conta</span>
                 </a>
             </div>
         </section>
@@ -72,50 +60,18 @@
             <div class="card history-card">
                 <div class="card-header">
                     <h3>Histórico Recente</h3>
-                    <a href="#">Ver mais</a>
+                    <a href="./dashboard.html">Ver mais</a>
                 </div>
 
                 <ul class="transaction-list">
-                    <li class="transaction-item">
-                        <div class="header-info-tl">
-                            <div class="icon expense">
-                                <i class="fa-solid fa-shopping-cart"></i>
-                            </div>
-                            <div class="transaction-details">
-                                <span class="title">Supermercado</span>
-                                <span class="subtitle">Compra do mês</span>
-                            </div>
-                        </div>
-                        
-                        <span class="transaction-amount expense">-R$ 450,00</span>
-                    </li>
-                    
-                    <li class="transaction-item">
-                        <div class="header-info-tl">
-                            <div class="icon income">
-                                <i class="fa-solid fa-dollar-sign"></i>
-                            </div>
-                            <div class="transaction-details">
-                                <span class="title">Salário</span>
-                                <span class="subtitle">Recebimento mensal</span>
-                            </div>
-                        </div>
-                        <span class="transaction-amount income">+R$ 2.500,00</span>
-                    </li>
+                    </ul>
 
-                    <li class="transaction-item">
-                        <div class="header-info-tl">
-                            <div class="icon expense">
-                                <i class="fa-solid fa-utensils"></i>
-                            </div>
-                            <div class="transaction-details">
-                                <span class="title">iFood</span>
-                                <span class="subtitle">Jantar</span>
-                            </div>
-                        </div>
-                        <span class="transaction-amount expense">-R$ 80,00</span>
-                    </li>
-                </ul>
+                <div class="transaction-list-empty">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    <p>Nenhuma transação encontrada.</p>
+                    <span>Adicione um ganho ou gasto para começar.</span>
+                </div>
+
             </div>
             
             <div class="fab-container">
