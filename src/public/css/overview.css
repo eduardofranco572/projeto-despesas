@@ -1,0 +1,212 @@
+.container-home {
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 2rem;
+    position: relative; 
+}
+
+.overview-header {
+    width: 100%;
+    max-width: 700px; 
+    margin-bottom: 2rem;
+}
+
+.overview-header h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.overview-header p {
+    font-size: 1rem;
+    color: var(--sub-text);
+}
+
+.card {
+    width: 100%;
+    max-width: 700px;
+    background-color: var(--background-card);
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--background);
+}
+
+.card-header h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.card-header a {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--green-color);
+    text-decoration: none;
+}
+
+.transaction-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.header-info-tl{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 1.5rem;
+}
+
+.transaction-item:not(:last-child) {
+    border-bottom: 1px solid var(--background);
+}
+
+.transaction-item .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+}
+
+.transaction-item .icon.expense {
+    background-color: #ffebee; 
+    color: var(--error);
+}
+
+.transaction-item .icon.income {
+    background-color: #e8f5e9; 
+    color: var(--green-color);
+}
+
+.transaction-details {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.transaction-details .title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.transaction-details .subtitle {
+    font-size: 0.9rem;
+    color: var(--sub-text);
+    margin-top: 0.4rem;
+}
+
+.transaction-amount {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.transaction-amount.expense {
+    color: var(--error);
+}
+
+.transaction-amount.income {
+    color: var(--green-color);
+}
+
+.fab-container {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 100;
+}
+
+.fab-options {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: all 0.2s ease-in-out;
+    position: absolute;
+    bottom: 100%;
+    right: 0;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.fab-container.active .fab-options {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.fab-option {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.75rem;
+    background-color: var(--background-card);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    color: var(--text);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    text-align: left;
+    white-space: nowrap;
+    transition: transform 0.2s ease;
+}
+
+.fab-option:hover {
+    transform: scale(1.05);
+}
+
+.fab-option i {
+    font-size: 1.1rem;
+}
+
+.fab-option i.fa-arrow-down { color: var(--green-color); }
+.fab-option i.fa-arrow-up { color: var(--error); }
+
+
+.fab-main {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--green-color);
+    color: var(--white);
+    border: none;
+    font-size: 1.75rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(44, 120, 124, 0.4);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.fab-container.active .fab-main {
+    transform: rotate(45deg);
+}
+
+.fab-main:hover {
+    transform: scale(1.1);
+    background-color: #256a6d;
+}

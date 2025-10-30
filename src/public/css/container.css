@@ -1,0 +1,115 @@
+body {
+    align-items: stretch;
+}
+
+.home-container {
+    display: flex;
+    width: 100%;
+    gap: 1.5rem;
+}
+
+.menu{
+    flex-basis: 280px; 
+    flex-shrink: 0;
+    background-color: var(--primary-color);
+    border-radius: 0rem 1rem 1rem 0rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.infos-menu{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.infos-menu h1 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--white);
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+}
+
+.infos-menu nav {
+    width: 100%;
+}
+
+.infos-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.infos-menu ul li {
+    width: 100%;
+}
+
+.infos-menu ul li a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9rem 1rem;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    color: var(--sub-text);
+    position: relative;
+    overflow: hidden; 
+    transition: background-color 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+}
+
+.infos-menu ul li a i {
+    width: 20px; 
+    text-align: center;
+}
+
+
+.infos-menu ul li a:hover {
+    background-color: var(--background-card); 
+    color: var(--text); 
+}
+
+.infos-menu ul li a.active {
+    background-color: var(--background-card);
+    color: var(--text);
+    padding-left: 1.5rem; 
+}
+
+.infos-menu ul li a.active::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+    background-color: var(--green-color); 
+}
+
+.footer-menu {
+    width: 100%;
+}
+
+.footer-menu a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.8rem 1rem;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    color: var(--sub-text);
+    transition: color 0.2s ease;
+}
+
+.footer-menu a:hover {
+    color: var(--white);
+}
